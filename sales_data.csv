@@ -1,0 +1,1001 @@
+OrderID,OrderDate,Customer,Region,Category,Product,Quantity,UnitPrice,Sales,Profit
+1,2025-01-01,Customer_72,East,Clothing,Cap,5,5934,29670,5451.86
+2,2025-01-01,Customer_100,Central,Office Supplies,Stapler,8,8522,68176,3829.81
+3,2025-01-01,Customer_64,North,Furniture,Sofa,5,1384,6920,977.61
+4,2025-01-02,Customer_49,South,Groceries,Beverages,3,2099,6297,1286.29
+5,2025-01-02,Customer_51,Central,Electronics,Headphones,7,14556,101892,18865.28
+6,2025-01-02,Customer_60,South,Furniture,Sofa,2,10433,20866,2950.12
+7,2025-01-03,Customer_92,West,Groceries,Cooking Oil,7,10948,76636,22987.62
+8,2025-01-03,Customer_50,West,Office Supplies,Notebook,8,7755,62040,8903.57
+9,2025-01-03,Customer_63,Central,Furniture,Sofa,2,7073,14146,2615.97
+10,2025-01-04,Customer_62,West,Furniture,Sofa,8,8092,64736,10785.22
+11,2025-01-04,Customer_89,North,Furniture,Table,9,5476,49284,14324.84
+12,2025-01-05,Customer_88,South,Electronics,Laptop,1,2227,2227,307.43
+13,2025-01-05,Customer_8,South,Office Supplies,Stapler,3,12906,38718,10894.51
+14,2025-01-05,Customer_41,North,Groceries,Cooking Oil,7,8592,60144,14253.49
+15,2025-01-06,Customer_99,Central,Furniture,Office Chair,8,11165,89320,28239.75
+16,2025-01-06,Customer_47,Central,Electronics,Headphones,3,4040,12120,3230.21
+17,2025-01-06,Customer_42,North,Office Supplies,Notebook,3,1063,3189,768.3
+18,2025-01-07,Customer_94,West,Clothing,Cap,5,7774,38870,8991.61
+19,2025-01-07,Customer_13,West,Office Supplies,File Organizer,7,10114,70798,18296.72
+20,2025-01-07,Customer_45,North,Clothing,Jeans,9,11452,103068,32099.31
+21,2025-01-08,Customer_84,West,Clothing,Shoes,7,5792,40544,5895.14
+22,2025-01-08,Customer_27,South,Electronics,Laptop,9,11067,99603,15515.22
+23,2025-01-09,Customer_62,South,Office Supplies,Stapler,5,13745,68725,10397.03
+24,2025-01-09,Customer_113,West,Office Supplies,Notebook,1,6785,6785,2298.31
+25,2025-01-09,Customer_101,South,Furniture,Bookshelf,1,11391,11391,695.6
+26,2025-01-10,Customer_92,North,Electronics,Smartphone,6,1054,6324,844.85
+27,2025-01-10,Customer_2,East,Electronics,Laptop,5,1907,9535,1757.63
+28,2025-01-10,Customer_17,East,Clothing,Jacket,6,2527,15162,2897.31
+29,2025-01-11,Customer_73,South,Furniture,Bookshelf,6,2711,16266,1012.27
+30,2025-01-11,Customer_36,East,Clothing,Shoes,3,9761,29283,5962.84
+31,2025-01-11,Customer_105,West,Office Supplies,Printer Paper,1,2159,2159,358.44
+32,2025-01-12,Customer_92,East,Furniture,Office Chair,9,6816,61344,6914.79
+33,2025-01-12,Customer_16,West,Furniture,Bookshelf,9,12035,108315,13891.26
+34,2025-01-13,Customer_37,Central,Electronics,Monitor,7,10448,73136,9775.46
+35,2025-01-13,Customer_24,West,Office Supplies,Stapler,6,11583,69498,21984.37
+36,2025-01-13,Customer_72,South,Clothing,Jacket,4,9837,39348,9864.4
+37,2025-01-14,Customer_25,East,Office Supplies,Notebook,2,14407,28814,4080.33
+38,2025-01-14,Customer_41,Central,Furniture,Bookshelf,4,8552,34208,1895.9
+39,2025-01-14,Customer_17,East,Groceries,Beverages,1,11127,11127,869.05
+40,2025-01-15,Customer_54,East,Office Supplies,File Organizer,8,3554,28432,5126.81
+41,2025-01-15,Customer_111,West,Groceries,Rice Bag,1,12940,12940,1540.58
+42,2025-01-15,Customer_64,East,Office Supplies,Printer Paper,1,7879,7879,812.59
+43,2025-01-16,Customer_6,Central,Clothing,Cap,3,14256,42768,14366.69
+44,2025-01-16,Customer_95,Central,Groceries,Rice Bag,3,899,2697,825.02
+45,2025-01-17,Customer_67,South,Groceries,Spices,2,2016,4032,679.02
+46,2025-01-17,Customer_32,North,Furniture,Bookshelf,6,1886,11316,1041.36
+47,2025-01-17,Customer_90,North,Office Supplies,Pen Set,1,11567,11567,2997.06
+48,2025-01-18,Customer_119,North,Office Supplies,File Organizer,3,2041,6123,1898.88
+49,2025-01-18,Customer_7,North,Groceries,Beverages,9,12523,112707,32627.39
+50,2025-01-18,Customer_87,East,Electronics,Monitor,2,13321,26642,4836.65
+51,2025-01-19,Customer_63,North,Office Supplies,Notebook,6,6657,39942,12306.98
+52,2025-01-19,Customer_70,North,Electronics,Monitor,6,2691,16146,2389.53
+53,2025-01-19,Customer_108,West,Groceries,Beverages,5,5422,27110,2049.63
+54,2025-01-20,Customer_55,East,Groceries,Beverages,8,8187,65496,5883.09
+55,2025-01-20,Customer_30,North,Furniture,Sofa,3,4952,14856,2520.26
+56,2025-01-21,Customer_55,North,Office Supplies,Printer Paper,5,8508,42540,3159.1
+57,2025-01-21,Customer_1,Central,Electronics,Monitor,1,11241,11241,1370.68
+58,2025-01-21,Customer_1,Central,Electronics,Keyboard,7,13191,92337,19973.07
+59,2025-01-22,Customer_26,West,Groceries,Snacks Pack,3,13484,40452,3480.87
+60,2025-01-22,Customer_47,Central,Groceries,Beverages,1,2341,2341,717.84
+61,2025-01-22,Customer_16,West,Clothing,Cap,5,13038,65190,10032.17
+62,2025-01-23,Customer_118,North,Groceries,Cooking Oil,5,3049,15245,1955.45
+63,2025-01-23,Customer_58,East,Furniture,Desk,1,9407,9407,2329.25
+64,2025-01-23,Customer_92,South,Clothing,Jeans,4,1887,7548,1910.78
+65,2025-01-24,Customer_33,South,Office Supplies,Printer Paper,3,11890,35670,11858.11
+66,2025-01-24,Customer_40,South,Office Supplies,Notebook,2,10938,21876,5151.28
+67,2025-01-25,Customer_26,Central,Electronics,Smartphone,2,8506,17012,2289.07
+68,2025-01-25,Customer_114,Central,Clothing,Jeans,8,7787,62296,10925.71
+69,2025-01-25,Customer_10,West,Groceries,Rice Bag,5,2704,13520,2981.92
+70,2025-01-26,Customer_112,East,Office Supplies,Notebook,4,5273,21092,2636.6
+71,2025-01-26,Customer_55,South,Groceries,Beverages,7,14752,103264,12543.57
+72,2025-01-26,Customer_112,West,Electronics,Laptop,9,1565,14085,1961.91
+73,2025-01-27,Customer_12,West,Office Supplies,Notebook,9,8282,74538,5768.2
+74,2025-01-27,Customer_111,East,Clothing,Shoes,5,11532,57660,7954.96
+75,2025-01-27,Customer_85,East,Electronics,Monitor,4,3836,15344,4411.0
+76,2025-01-28,Customer_42,Central,Electronics,Keyboard,7,6741,47187,10138.54
+77,2025-01-28,Customer_107,Central,Groceries,Snacks Pack,2,5046,10092,937.52
+78,2025-01-29,Customer_17,West,Furniture,Desk,6,1742,10452,1858.65
+79,2025-01-29,Customer_27,North,Furniture,Office Chair,2,1740,3480,709.91
+80,2025-01-29,Customer_86,South,Office Supplies,File Organizer,4,10072,40288,13463.23
+81,2025-01-30,Customer_36,West,Electronics,Keyboard,6,7619,45714,3430.85
+82,2025-01-30,Customer_74,East,Groceries,Beverages,3,12526,37578,6776.65
+83,2025-01-30,Customer_92,North,Groceries,Spices,4,6819,27276,7641.6
+84,2025-01-31,Customer_77,East,Electronics,Laptop,9,1414,12726,2460.12
+85,2025-01-31,Customer_6,Central,Electronics,Laptop,5,4375,21875,4556.79
+86,2025-01-31,Customer_36,Central,Office Supplies,Printer Paper,3,14170,42510,14487.02
+87,2025-02-01,Customer_14,South,Furniture,Office Chair,1,9788,9788,2535.85
+88,2025-02-01,Customer_12,East,Office Supplies,Notebook,8,8749,69992,13067.3
+89,2025-02-02,Customer_92,North,Clothing,Cap,4,12577,50308,8375.3
+90,2025-02-02,Customer_92,West,Clothing,Jeans,5,12528,62640,8016.98
+91,2025-02-02,Customer_33,South,Office Supplies,Notebook,5,8091,40455,9338.41
+92,2025-02-03,Customer_6,East,Groceries,Spices,2,7226,14452,3869.03
+93,2025-02-03,Customer_56,North,Electronics,Smartphone,2,7618,15236,968.49
+94,2025-02-03,Customer_96,North,Electronics,Laptop,1,14290,14290,3261.54
+95,2025-02-04,Customer_49,East,Electronics,Headphones,1,1833,1833,111.9
+96,2025-02-04,Customer_81,West,Electronics,Keyboard,5,10060,50300,17554.25
+97,2025-02-04,Customer_37,Central,Groceries,Spices,3,13656,40968,5011.43
+98,2025-02-05,Customer_45,East,Electronics,Laptop,4,5765,23060,7228.53
+99,2025-02-05,Customer_34,North,Furniture,Sofa,6,10557,63342,18965.32
+100,2025-02-06,Customer_54,South,Furniture,Sofa,5,11429,57145,17886.16
+101,2025-02-06,Customer_85,Central,Electronics,Laptop,2,10514,21028,2394.86
+102,2025-02-06,Customer_98,North,Clothing,Jeans,2,7141,14282,3091.26
+103,2025-02-07,Customer_38,West,Office Supplies,Pen Set,1,9750,9750,1647.39
+104,2025-02-07,Customer_5,South,Furniture,Bookshelf,4,337,1348,442.11
+105,2025-02-07,Customer_84,West,Furniture,Office Chair,8,4364,34912,12010.07
+106,2025-02-08,Customer_107,Central,Groceries,Cooking Oil,3,6454,19362,1716.71
+107,2025-02-08,Customer_56,West,Office Supplies,Printer Paper,9,11658,104922,32766.65
+108,2025-02-08,Customer_61,North,Office Supplies,File Organizer,3,7770,23310,6912.28
+109,2025-02-09,Customer_61,North,Furniture,Sofa,6,13916,83496,17919.46
+110,2025-02-09,Customer_90,West,Groceries,Rice Bag,2,10360,20720,4165.24
+111,2025-02-10,Customer_26,South,Groceries,Snacks Pack,9,6390,57510,13708.67
+112,2025-02-10,Customer_26,South,Office Supplies,File Organizer,4,13768,55072,4149.96
+113,2025-02-10,Customer_79,West,Office Supplies,File Organizer,8,13213,105704,12772.74
+114,2025-02-11,Customer_26,Central,Clothing,Jeans,8,13370,106960,28237.96
+115,2025-02-11,Customer_18,Central,Office Supplies,Printer Paper,6,7082,42492,7187.49
+116,2025-02-11,Customer_74,West,Electronics,Keyboard,7,2176,15232,4603.31
+117,2025-02-12,Customer_17,South,Furniture,Sofa,4,6368,25472,6463.03
+118,2025-02-12,Customer_18,Central,Office Supplies,Notebook,4,4406,17624,4776.93
+119,2025-02-12,Customer_42,East,Electronics,Monitor,9,11052,99468,15807.92
+120,2025-02-13,Customer_56,East,Furniture,Desk,6,4012,24072,7946.35
+121,2025-02-13,Customer_94,West,Groceries,Spices,8,11262,90096,27271.54
+122,2025-02-14,Customer_36,Central,Office Supplies,Stapler,8,5542,44336,14142.43
+123,2025-02-14,Customer_4,East,Clothing,Shoes,6,317,1902,242.26
+124,2025-02-14,Customer_79,North,Office Supplies,Notebook,8,13946,111568,33646.09
+125,2025-02-15,Customer_19,West,Groceries,Cooking Oil,4,424,1696,459.4
+126,2025-02-15,Customer_14,North,Clothing,T-Shirt,6,2028,12168,2455.88
+127,2025-02-15,Customer_3,East,Clothing,Cap,1,9293,9293,1403.07
+128,2025-02-16,Customer_44,North,Furniture,Table,2,2260,4520,1154.28
+129,2025-02-16,Customer_73,Central,Clothing,T-Shirt,1,3024,3024,691.56
+130,2025-02-17,Customer_62,Central,Office Supplies,Notebook,2,12821,25642,8458.82
+131,2025-02-17,Customer_76,North,Office Supplies,Notebook,3,9962,29886,9800.66
+132,2025-02-17,Customer_105,East,Clothing,Cap,5,6613,33065,9584.26
+133,2025-02-18,Customer_5,Central,Office Supplies,File Organizer,3,7746,23238,5580.08
+134,2025-02-18,Customer_42,Central,Clothing,T-Shirt,9,10841,97569,28780.89
+135,2025-02-18,Customer_23,South,Office Supplies,File Organizer,1,2912,2912,456.04
+136,2025-02-19,Customer_39,East,Furniture,Table,3,8589,25767,8553.35
+137,2025-02-19,Customer_15,West,Office Supplies,Pen Set,1,10427,10427,2840.71
+138,2025-02-19,Customer_38,Central,Office Supplies,Printer Paper,9,1320,11880,3113.68
+139,2025-02-20,Customer_86,West,Office Supplies,Notebook,2,4812,9624,3012.6
+140,2025-02-20,Customer_109,West,Electronics,Keyboard,8,8063,64504,12945.08
+141,2025-02-21,Customer_76,West,Groceries,Spices,2,294,588,134.97
+142,2025-02-21,Customer_43,North,Clothing,Shoes,5,5979,29895,3123.41
+143,2025-02-21,Customer_12,East,Furniture,Desk,8,11397,91176,7315.81
+144,2025-02-22,Customer_76,East,Electronics,Monitor,4,13835,55340,15883.99
+145,2025-02-22,Customer_92,South,Groceries,Cooking Oil,9,5309,47781,3497.39
+146,2025-02-22,Customer_46,South,Electronics,Headphones,5,3676,18380,1831.68
+147,2025-02-23,Customer_63,South,Clothing,T-Shirt,6,4862,29172,3448.68
+148,2025-02-23,Customer_9,Central,Groceries,Rice Bag,4,6656,26624,1368.2
+149,2025-02-23,Customer_25,West,Electronics,Headphones,6,8777,52662,9990.51
+150,2025-02-24,Customer_17,East,Office Supplies,Pen Set,3,1405,4215,433.79
+151,2025-02-24,Customer_49,South,Clothing,Cap,6,2913,17478,942.56
+152,2025-02-25,Customer_84,South,Groceries,Rice Bag,9,888,7992,1735.8
+153,2025-02-25,Customer_71,South,Clothing,Cap,1,1959,1959,137.37
+154,2025-02-25,Customer_62,East,Office Supplies,Stapler,1,4724,4724,771.51
+155,2025-02-26,Customer_78,South,Office Supplies,Pen Set,3,11449,34347,7120.72
+156,2025-02-26,Customer_94,North,Clothing,T-Shirt,6,9338,56028,5410.74
+157,2025-02-26,Customer_32,East,Electronics,Keyboard,3,10293,30879,6422.01
+158,2025-02-27,Customer_7,North,Electronics,Monitor,8,1032,8256,1779.31
+159,2025-02-27,Customer_72,Central,Office Supplies,Stapler,6,3510,21060,4650.74
+160,2025-02-27,Customer_111,West,Office Supplies,Notebook,8,8170,65360,8036.12
+161,2025-02-28,Customer_37,West,Office Supplies,Printer Paper,6,6812,40872,7026.62
+162,2025-02-28,Customer_23,South,Furniture,Desk,5,4442,22210,1928.56
+163,2025-03-01,Customer_60,Central,Office Supplies,Printer Paper,2,8905,17810,5755.96
+164,2025-03-01,Customer_106,East,Groceries,Beverages,2,13194,26388,5992.41
+165,2025-03-01,Customer_37,Central,Clothing,Shoes,6,1479,8874,1913.36
+166,2025-03-02,Customer_99,West,Furniture,Table,4,11969,47876,13361.32
+167,2025-03-02,Customer_110,East,Electronics,Smartphone,7,4423,30961,3239.52
+168,2025-03-02,Customer_14,South,Furniture,Bookshelf,9,2799,25191,6540.94
+169,2025-03-03,Customer_110,East,Electronics,Laptop,4,7009,28036,5823.27
+170,2025-03-03,Customer_75,Central,Groceries,Cooking Oil,6,10567,63402,5409.8
+171,2025-03-03,Customer_17,North,Clothing,T-Shirt,5,7341,36705,10971.95
+172,2025-03-04,Customer_27,Central,Groceries,Cooking Oil,9,845,7605,2050.73
+173,2025-03-04,Customer_53,Central,Furniture,Sofa,7,11345,79415,25756.16
+174,2025-03-05,Customer_62,West,Furniture,Table,2,3267,6534,2205.8
+175,2025-03-05,Customer_36,Central,Electronics,Headphones,3,13281,39843,2807.93
+176,2025-03-05,Customer_113,West,Office Supplies,Stapler,7,9642,67494,22596.45
+177,2025-03-06,Customer_36,North,Groceries,Rice Bag,4,1962,7848,2373.7
+178,2025-03-06,Customer_107,Central,Electronics,Headphones,2,14736,29472,8289.7
+179,2025-03-06,Customer_40,South,Groceries,Rice Bag,1,5960,5960,1183.94
+180,2025-03-07,Customer_39,South,Office Supplies,Pen Set,3,12618,37854,2775.82
+181,2025-03-07,Customer_94,East,Clothing,Shoes,6,7209,43254,3500.47
+182,2025-03-07,Customer_49,East,Groceries,Beverages,1,529,529,136.04
+183,2025-03-08,Customer_8,East,Electronics,Monitor,5,11544,57720,14293.49
+184,2025-03-08,Customer_12,South,Electronics,Smartphone,9,8244,74196,18621.36
+185,2025-03-09,Customer_85,North,Furniture,Office Chair,6,12737,76422,10993.8
+186,2025-03-09,Customer_48,East,Groceries,Rice Bag,8,1721,13768,2430.45
+187,2025-03-09,Customer_39,West,Groceries,Cooking Oil,3,4697,14091,2913.04
+188,2025-03-10,Customer_60,West,Electronics,Headphones,2,330,660,170.87
+189,2025-03-10,Customer_4,South,Furniture,Sofa,6,1120,6720,1823.52
+190,2025-03-10,Customer_108,North,Electronics,Keyboard,2,8702,17404,3282.1
+191,2025-03-11,Customer_13,Central,Furniture,Bookshelf,2,14119,28238,8178.71
+192,2025-03-11,Customer_93,South,Clothing,Cap,5,13235,66175,15766.3
+193,2025-03-11,Customer_30,North,Clothing,T-Shirt,9,8390,75510,13320.5
+194,2025-03-12,Customer_3,South,Groceries,Rice Bag,8,2233,17864,2481.17
+195,2025-03-12,Customer_53,South,Groceries,Rice Bag,9,4694,42246,6983.18
+196,2025-03-13,Customer_37,East,Clothing,Shoes,5,9330,46650,10569.32
+197,2025-03-13,Customer_25,North,Office Supplies,File Organizer,7,13259,92813,11091.29
+198,2025-03-13,Customer_115,Central,Clothing,Cap,2,1024,2048,237.87
+199,2025-03-14,Customer_120,East,Electronics,Smartphone,6,1996,11976,2861.47
+200,2025-03-14,Customer_20,East,Electronics,Laptop,1,9988,9988,1279.16
+201,2025-03-14,Customer_62,North,Office Supplies,Pen Set,1,14751,14751,4708.97
+202,2025-03-15,Customer_111,Central,Office Supplies,File Organizer,9,10768,96912,30864.19
+203,2025-03-15,Customer_105,East,Groceries,Cooking Oil,8,7690,61520,8113.74
+204,2025-03-15,Customer_25,East,Groceries,Rice Bag,2,9747,19494,1181.86
+205,2025-03-16,Customer_59,East,Electronics,Keyboard,2,9375,18750,2358.65
+206,2025-03-16,Customer_18,North,Office Supplies,File Organizer,6,8428,50568,5868.67
+207,2025-03-17,Customer_77,Central,Groceries,Beverages,1,5433,5433,1078.69
+208,2025-03-17,Customer_67,North,Groceries,Snacks Pack,8,11503,92024,23319.33
+209,2025-03-17,Customer_33,Central,Office Supplies,File Organizer,6,4511,27066,7828.24
+210,2025-03-18,Customer_59,East,Clothing,T-Shirt,9,7124,64116,19305.58
+211,2025-03-18,Customer_100,North,Electronics,Keyboard,6,4995,29970,2924.52
+212,2025-03-18,Customer_115,North,Office Supplies,File Organizer,7,12913,90391,8014.15
+213,2025-03-19,Customer_100,North,Office Supplies,File Organizer,2,8980,17960,3632.24
+214,2025-03-19,Customer_113,East,Furniture,Table,9,2264,20376,1726.93
+215,2025-03-19,Customer_35,Central,Furniture,Sofa,6,10906,65436,18211.39
+216,2025-03-20,Customer_63,North,Furniture,Office Chair,5,5284,26420,7573.08
+217,2025-03-20,Customer_68,North,Clothing,Shoes,1,9309,9309,2444.28
+218,2025-03-21,Customer_82,East,Electronics,Smartphone,2,7637,15274,5224.42
+219,2025-03-21,Customer_99,West,Groceries,Beverages,4,2628,10512,1735.36
+220,2025-03-21,Customer_6,South,Groceries,Snacks Pack,3,10898,32694,8336.6
+221,2025-03-22,Customer_29,North,Furniture,Desk,4,14488,57952,4674.3
+222,2025-03-22,Customer_75,Central,Electronics,Keyboard,4,2023,8092,604.59
+223,2025-03-22,Customer_67,East,Clothing,Jacket,1,11845,11845,1129.03
+224,2025-03-23,Customer_47,Central,Clothing,Cap,5,12418,62090,21070.62
+225,2025-03-23,Customer_3,Central,Office Supplies,Notebook,1,13057,13057,4155.13
+226,2025-03-23,Customer_64,East,Furniture,Table,1,9184,9184,2428.96
+227,2025-03-24,Customer_72,East,Furniture,Sofa,9,5976,53784,4160.16
+228,2025-03-24,Customer_71,West,Office Supplies,Pen Set,3,12836,38508,3441.59
+229,2025-03-25,Customer_3,North,Groceries,Beverages,4,7925,31700,5979.55
+230,2025-03-25,Customer_100,West,Electronics,Monitor,9,5997,53973,6350.57
+231,2025-03-25,Customer_2,Central,Clothing,Cap,8,783,6264,896.43
+232,2025-03-26,Customer_18,Central,Groceries,Rice Bag,2,1589,3178,1088.18
+233,2025-03-26,Customer_33,South,Office Supplies,File Organizer,6,3696,22176,1372.38
+234,2025-03-26,Customer_76,South,Office Supplies,Notebook,9,3317,29853,2768.83
+235,2025-03-27,Customer_74,South,Clothing,Shoes,8,6247,49976,16610.59
+236,2025-03-27,Customer_33,South,Electronics,Smartphone,9,12436,111924,8366.61
+237,2025-03-27,Customer_22,North,Groceries,Beverages,7,10633,74431,25547.69
+238,2025-03-28,Customer_15,North,Furniture,Desk,2,305,610,61.15
+239,2025-03-28,Customer_67,Central,Electronics,Headphones,6,2256,13536,4478.57
+240,2025-03-29,Customer_8,West,Electronics,Smartphone,8,10105,80840,19206.89
+241,2025-03-29,Customer_84,East,Clothing,Jacket,4,11853,47412,13995.52
+242,2025-03-29,Customer_60,South,Furniture,Bookshelf,2,7379,14758,1831.92
+243,2025-03-30,Customer_115,Central,Groceries,Rice Bag,3,3838,11514,2199.8
+244,2025-03-30,Customer_55,Central,Groceries,Spices,3,8179,24537,5314.94
+245,2025-03-30,Customer_96,Central,Furniture,Bookshelf,8,3120,24960,4941.66
+246,2025-03-31,Customer_35,East,Clothing,Jeans,6,6278,37668,4183.92
+247,2025-03-31,Customer_31,Central,Clothing,T-Shirt,8,8795,70360,16789.97
+248,2025-03-31,Customer_60,West,Clothing,Shoes,8,1912,15296,3123.42
+249,2025-04-01,Customer_117,North,Electronics,Monitor,2,5831,11662,2703.91
+250,2025-04-01,Customer_115,North,Furniture,Sofa,3,12673,38019,12307.09
+251,2025-04-02,Customer_18,Central,Clothing,Jacket,8,14556,116448,31433.26
+252,2025-04-02,Customer_112,West,Office Supplies,Pen Set,7,11761,82327,9983.22
+253,2025-04-02,Customer_38,Central,Furniture,Table,9,2565,23085,1828.75
+254,2025-04-03,Customer_2,West,Groceries,Rice Bag,7,13325,93275,22911.79
+255,2025-04-03,Customer_66,West,Electronics,Laptop,3,9644,28932,1524.98
+256,2025-04-03,Customer_45,West,Electronics,Monitor,7,3574,25018,3012.22
+257,2025-04-04,Customer_93,North,Furniture,Bookshelf,9,9672,87048,16089.09
+258,2025-04-04,Customer_57,South,Office Supplies,Printer Paper,6,6299,37794,6190.94
+259,2025-04-05,Customer_76,Central,Office Supplies,File Organizer,5,10744,53720,16290.65
+260,2025-04-05,Customer_61,West,Clothing,Shoes,4,4153,16612,5747.88
+261,2025-04-05,Customer_26,West,Electronics,Keyboard,1,6462,6462,758.71
+262,2025-04-06,Customer_69,East,Groceries,Spices,1,9400,9400,2118.77
+263,2025-04-06,Customer_53,West,Clothing,Jeans,2,1439,2878,736.16
+264,2025-04-06,Customer_29,North,Furniture,Office Chair,9,5542,49878,6297.96
+265,2025-04-07,Customer_38,West,Office Supplies,Pen Set,4,6494,25976,1532.38
+266,2025-04-07,Customer_106,North,Groceries,Beverages,7,7375,51625,17602.76
+267,2025-04-07,Customer_111,Central,Electronics,Keyboard,6,1398,8388,2162.32
+268,2025-04-08,Customer_30,North,Furniture,Bookshelf,2,12441,24882,5856.08
+269,2025-04-08,Customer_72,East,Electronics,Monitor,9,5109,45981,14971.57
+270,2025-04-09,Customer_48,Central,Electronics,Headphones,5,10800,54000,4426.81
+271,2025-04-09,Customer_64,North,Clothing,Jeans,6,774,4644,1593.6
+272,2025-04-09,Customer_73,Central,Electronics,Laptop,5,3430,17150,4656.82
+273,2025-04-10,Customer_102,Central,Clothing,Jeans,4,10029,40116,7279.12
+274,2025-04-10,Customer_105,Central,Furniture,Desk,7,9242,64694,20098.5
+275,2025-04-10,Customer_15,Central,Electronics,Laptop,1,11539,11539,2688.0
+276,2025-04-11,Customer_93,West,Groceries,Snacks Pack,9,1640,14760,1789.85
+277,2025-04-11,Customer_102,West,Electronics,Headphones,3,11407,34221,8571.12
+278,2025-04-11,Customer_3,South,Furniture,Desk,5,12257,61285,20557.66
+279,2025-04-12,Customer_93,Central,Furniture,Sofa,9,211,1899,179.83
+280,2025-04-12,Customer_15,West,Groceries,Beverages,7,5645,39515,10829.59
+281,2025-04-13,Customer_109,East,Clothing,Jacket,5,606,3030,543.15
+282,2025-04-13,Customer_36,South,Groceries,Beverages,3,12246,36738,4009.81
+283,2025-04-13,Customer_78,North,Groceries,Snacks Pack,4,7351,29404,6084.43
+284,2025-04-14,Customer_35,West,Office Supplies,File Organizer,8,7511,60088,4620.04
+285,2025-04-14,Customer_77,South,Furniture,Desk,4,2337,9348,809.22
+286,2025-04-14,Customer_39,North,Office Supplies,Printer Paper,7,7302,51114,4194.57
+287,2025-04-15,Customer_56,North,Furniture,Table,4,5403,21612,4215.72
+288,2025-04-15,Customer_106,Central,Electronics,Monitor,7,7485,52395,10717.53
+289,2025-04-15,Customer_9,North,Clothing,T-Shirt,8,10817,86536,13692.74
+290,2025-04-16,Customer_91,North,Furniture,Office Chair,5,5899,29495,3906.37
+291,2025-04-16,Customer_39,West,Office Supplies,Printer Paper,9,345,3105,869.39
+292,2025-04-17,Customer_69,North,Furniture,Office Chair,1,682,682,211.95
+293,2025-04-17,Customer_22,South,Electronics,Keyboard,5,10858,54290,12602.24
+294,2025-04-17,Customer_78,South,Office Supplies,Pen Set,9,7621,68589,6346.7
+295,2025-04-18,Customer_67,North,Office Supplies,File Organizer,6,6980,41880,11109.9
+296,2025-04-18,Customer_46,West,Electronics,Headphones,3,5899,17697,4730.44
+297,2025-04-18,Customer_104,West,Furniture,Table,5,12840,64200,14684.16
+298,2025-04-19,Customer_70,East,Electronics,Laptop,9,11438,102942,7291.09
+299,2025-04-19,Customer_60,North,Electronics,Monitor,5,2675,13375,1606.52
+300,2025-04-19,Customer_118,East,Groceries,Cooking Oil,3,8733,26199,6571.92
+301,2025-04-20,Customer_35,South,Clothing,Jeans,2,9886,19772,3748.01
+302,2025-04-20,Customer_69,West,Clothing,Jeans,9,12798,115182,24274.41
+303,2025-04-21,Customer_16,South,Electronics,Monitor,8,7323,58584,11275.43
+304,2025-04-21,Customer_104,East,Groceries,Beverages,6,9932,59592,16158.61
+305,2025-04-21,Customer_30,South,Clothing,T-Shirt,5,13595,67975,16115.22
+306,2025-04-22,Customer_16,Central,Furniture,Office Chair,6,9915,59490,15623.47
+307,2025-04-22,Customer_109,North,Clothing,T-Shirt,2,2608,5216,397.94
+308,2025-04-22,Customer_65,South,Office Supplies,Notebook,3,5499,16497,2209.13
+309,2025-04-23,Customer_55,North,Furniture,Sofa,6,1642,9852,2816.52
+310,2025-04-23,Customer_106,West,Clothing,Cap,1,12529,12529,2655.14
+311,2025-04-23,Customer_30,North,Groceries,Snacks Pack,6,3338,20028,5748.22
+312,2025-04-24,Customer_35,Central,Clothing,T-Shirt,2,7202,14404,3723.22
+313,2025-04-24,Customer_10,North,Furniture,Sofa,9,10377,93393,8382.71
+314,2025-04-25,Customer_110,South,Electronics,Monitor,6,8629,51774,5304.33
+315,2025-04-25,Customer_6,South,Office Supplies,Stapler,9,5972,53748,8613.67
+316,2025-04-25,Customer_25,West,Groceries,Cooking Oil,4,7540,30160,6480.14
+317,2025-04-26,Customer_18,West,Clothing,Cap,6,2919,17514,2010.81
+318,2025-04-26,Customer_31,East,Furniture,Sofa,3,14028,42084,11961.47
+319,2025-04-26,Customer_11,North,Furniture,Office Chair,2,13764,27528,6492.46
+320,2025-04-27,Customer_99,South,Electronics,Headphones,5,5648,28240,8043.0
+321,2025-04-27,Customer_4,South,Office Supplies,Printer Paper,4,1838,7352,872.45
+322,2025-04-27,Customer_93,West,Groceries,Beverages,4,619,2476,515.29
+323,2025-04-28,Customer_63,West,Furniture,Table,3,14690,44070,7678.71
+324,2025-04-28,Customer_55,Central,Groceries,Spices,2,14085,28170,5476.34
+325,2025-04-29,Customer_120,North,Groceries,Cooking Oil,7,9292,65044,7451.48
+326,2025-04-29,Customer_109,North,Groceries,Cooking Oil,5,2585,12925,896.8
+327,2025-04-29,Customer_113,East,Clothing,T-Shirt,5,2555,12775,1658.27
+328,2025-04-30,Customer_34,West,Groceries,Cooking Oil,4,4919,19676,5336.27
+329,2025-04-30,Customer_52,Central,Office Supplies,Notebook,6,10993,65958,18831.34
+330,2025-04-30,Customer_64,South,Groceries,Rice Bag,1,3391,3391,490.41
+331,2025-05-01,Customer_48,West,Electronics,Smartphone,1,7377,7377,2427.74
+332,2025-05-01,Customer_75,West,Clothing,Cap,7,11241,78687,13054.54
+333,2025-05-01,Customer_87,West,Electronics,Laptop,8,7540,60320,5733.46
+334,2025-05-02,Customer_8,Central,Clothing,T-Shirt,8,11968,95744,26220.66
+335,2025-05-02,Customer_24,East,Electronics,Keyboard,3,2911,8733,529.84
+336,2025-05-03,Customer_31,North,Clothing,Cap,4,10066,40264,13739.08
+337,2025-05-03,Customer_51,West,Office Supplies,Stapler,5,9164,45820,11367.52
+338,2025-05-03,Customer_95,South,Furniture,Sofa,8,4039,32312,3824.21
+339,2025-05-04,Customer_67,North,Electronics,Smartphone,1,2027,2027,475.34
+340,2025-05-04,Customer_119,South,Electronics,Laptop,2,14289,28578,8276.6
+341,2025-05-04,Customer_118,North,Clothing,Jacket,5,6503,32515,8922.83
+342,2025-05-05,Customer_10,East,Clothing,Jeans,1,9327,9327,2141.1
+343,2025-05-05,Customer_78,East,Electronics,Laptop,9,12089,108801,36222.33
+344,2025-05-05,Customer_32,West,Clothing,Cap,3,885,2655,142.88
+345,2025-05-06,Customer_32,North,Groceries,Snacks Pack,7,238,1666,506.39
+346,2025-05-06,Customer_13,Central,Electronics,Smartphone,5,14415,72075,19781.53
+347,2025-05-07,Customer_89,East,Clothing,Jacket,6,7203,43218,2720.66
+348,2025-05-07,Customer_85,Central,Furniture,Desk,4,8674,34696,11780.64
+349,2025-05-07,Customer_22,Central,Office Supplies,Printer Paper,5,1924,9620,2626.52
+350,2025-05-08,Customer_30,Central,Office Supplies,Stapler,7,6451,45157,10877.75
+351,2025-05-08,Customer_16,North,Groceries,Cooking Oil,8,6472,51776,14109.67
+352,2025-05-08,Customer_104,West,Office Supplies,Notebook,3,5543,16629,5220.59
+353,2025-05-09,Customer_10,South,Furniture,Bookshelf,5,4167,20835,6136.65
+354,2025-05-09,Customer_41,North,Office Supplies,Stapler,9,2747,24723,5123.79
+355,2025-05-09,Customer_54,North,Furniture,Desk,1,14485,14485,1604.13
+356,2025-05-10,Customer_20,South,Furniture,Table,3,8102,24306,3443.7
+357,2025-05-10,Customer_4,North,Office Supplies,File Organizer,4,9435,37740,10722.69
+358,2025-05-11,Customer_102,Central,Office Supplies,Pen Set,5,13309,66545,17214.22
+359,2025-05-11,Customer_60,West,Groceries,Cooking Oil,9,5236,47124,3670.83
+360,2025-05-11,Customer_88,East,Clothing,Cap,5,4631,23155,2723.76
+361,2025-05-12,Customer_30,North,Clothing,Shoes,2,14426,28852,3778.06
+362,2025-05-12,Customer_63,South,Clothing,Jacket,3,12893,38679,10003.34
+363,2025-05-12,Customer_31,Central,Clothing,Jeans,4,10458,41832,7615.92
+364,2025-05-13,Customer_18,South,Clothing,T-Shirt,4,1336,5344,1226.27
+365,2025-05-13,Customer_118,South,Office Supplies,Stapler,1,10840,10840,2615.32
+366,2025-05-13,Customer_75,West,Clothing,Jacket,7,14672,102704,34415.48
+367,2025-05-14,Customer_61,West,Groceries,Rice Bag,2,14282,28564,1652.68
+368,2025-05-14,Customer_109,South,Electronics,Keyboard,3,7100,21300,1423.71
+369,2025-05-15,Customer_69,East,Office Supplies,Pen Set,5,10395,51975,15113.97
+370,2025-05-15,Customer_70,West,Furniture,Table,4,13125,52500,14090.04
+371,2025-05-15,Customer_24,South,Furniture,Bookshelf,9,11051,99459,27814.09
+372,2025-05-16,Customer_57,West,Clothing,Shoes,4,14175,56700,10864.75
+373,2025-05-16,Customer_30,North,Groceries,Beverages,6,9635,57810,7672.31
+374,2025-05-16,Customer_89,North,Clothing,Jeans,6,5875,35250,3416.24
+375,2025-05-17,Customer_82,West,Clothing,Jacket,9,14731,132579,19165.2
+376,2025-05-17,Customer_20,East,Office Supplies,Pen Set,8,12118,96944,30502.53
+377,2025-05-18,Customer_108,North,Groceries,Cooking Oil,8,13383,107064,25409.25
+378,2025-05-18,Customer_82,Central,Groceries,Cooking Oil,5,3870,19350,2117.46
+379,2025-05-18,Customer_89,East,Electronics,Headphones,5,12871,64355,21894.01
+380,2025-05-19,Customer_50,South,Groceries,Rice Bag,5,8075,40375,7081.65
+381,2025-05-19,Customer_24,South,Electronics,Laptop,2,6371,12742,3400.13
+382,2025-05-19,Customer_98,South,Electronics,Laptop,6,1717,10302,1931.52
+383,2025-05-20,Customer_5,Central,Electronics,Smartphone,2,14557,29114,8879.55
+384,2025-05-20,Customer_16,North,Furniture,Desk,3,13124,39372,10818.84
+385,2025-05-20,Customer_10,East,Clothing,Shoes,3,1927,5781,1666.07
+386,2025-05-21,Customer_26,West,Electronics,Keyboard,4,14389,57556,15898.83
+387,2025-05-21,Customer_14,West,Groceries,Beverages,9,7023,63207,21837.82
+388,2025-05-22,Customer_25,North,Furniture,Office Chair,8,13765,110120,16859.26
+389,2025-05-22,Customer_116,North,Clothing,T-Shirt,3,5069,15207,2457.14
+390,2025-05-22,Customer_43,North,Electronics,Headphones,3,7052,21156,7179.14
+391,2025-05-23,Customer_92,West,Clothing,Jeans,9,10603,95427,12685.35
+392,2025-05-23,Customer_60,North,Electronics,Smartphone,4,3725,14900,4290.88
+393,2025-05-23,Customer_27,East,Office Supplies,File Organizer,2,2098,4196,1447.86
+394,2025-05-24,Customer_119,South,Electronics,Monitor,8,812,6496,1752.56
+395,2025-05-24,Customer_94,West,Office Supplies,File Organizer,6,6709,40254,3020.63
+396,2025-05-24,Customer_46,East,Electronics,Monitor,7,7383,51681,17908.75
+397,2025-05-25,Customer_30,Central,Groceries,Spices,2,1483,2966,1035.5
+398,2025-05-25,Customer_69,East,Furniture,Bookshelf,9,6474,58266,12132.14
+399,2025-05-26,Customer_26,North,Electronics,Monitor,5,426,2130,226.26
+400,2025-05-26,Customer_102,West,Groceries,Rice Bag,2,845,1690,444.59
+401,2025-05-26,Customer_66,East,Clothing,T-Shirt,9,11164,100476,12689.78
+402,2025-05-27,Customer_30,West,Office Supplies,Printer Paper,5,6499,32495,9676.8
+403,2025-05-27,Customer_52,East,Electronics,Keyboard,2,12528,25056,6812.76
+404,2025-05-27,Customer_57,East,Furniture,Desk,7,11639,81473,18182.73
+405,2025-05-28,Customer_11,West,Electronics,Keyboard,3,12776,38328,3368.24
+406,2025-05-28,Customer_40,East,Furniture,Desk,8,355,2840,722.78
+407,2025-05-28,Customer_1,West,Electronics,Monitor,8,4030,32240,4313.16
+408,2025-05-29,Customer_25,North,Office Supplies,Printer Paper,6,14678,88068,10021.55
+409,2025-05-29,Customer_53,Central,Office Supplies,Notebook,4,6315,25260,7864.99
+410,2025-05-30,Customer_77,West,Electronics,Headphones,2,1338,2676,862.1
+411,2025-05-30,Customer_91,East,Office Supplies,Stapler,2,6901,13802,2596.26
+412,2025-05-30,Customer_19,East,Clothing,Cap,4,10296,41184,2578.42
+413,2025-05-31,Customer_110,East,Furniture,Office Chair,3,3146,9438,2606.67
+414,2025-05-31,Customer_45,West,Electronics,Monitor,7,12181,85267,22851.67
+415,2025-05-31,Customer_19,South,Office Supplies,Printer Paper,4,4693,18772,2168.78
+416,2025-06-01,Customer_40,West,Groceries,Spices,1,485,485,30.96
+417,2025-06-01,Customer_14,South,Electronics,Monitor,5,1962,9810,1156.65
+418,2025-06-01,Customer_68,East,Electronics,Monitor,8,8004,64032,14597.15
+419,2025-06-02,Customer_48,South,Electronics,Keyboard,3,978,2934,1022.88
+420,2025-06-02,Customer_69,Central,Furniture,Table,4,12332,49328,11330.32
+421,2025-06-03,Customer_73,Central,Electronics,Keyboard,9,13835,124515,38670.06
+422,2025-06-03,Customer_87,Central,Furniture,Office Chair,8,10771,86168,27849.75
+423,2025-06-03,Customer_52,North,Electronics,Headphones,6,14767,88602,29631.39
+424,2025-06-04,Customer_51,Central,Clothing,T-Shirt,4,2046,8184,1667.16
+425,2025-06-04,Customer_45,West,Clothing,Shoes,3,11293,33879,4363.71
+426,2025-06-04,Customer_1,South,Furniture,Bookshelf,8,9502,76016,13081.71
+427,2025-06-05,Customer_61,South,Electronics,Smartphone,6,9121,54726,17633.49
+428,2025-06-05,Customer_65,North,Office Supplies,Printer Paper,9,10532,94788,18189.0
+429,2025-06-05,Customer_84,Central,Office Supplies,Stapler,8,6008,48064,9851.76
+430,2025-06-06,Customer_20,East,Electronics,Laptop,1,4897,4897,924.83
+431,2025-06-06,Customer_107,North,Groceries,Rice Bag,6,10821,64926,8657.66
+432,2025-06-07,Customer_17,South,Groceries,Rice Bag,8,10204,81632,12535.98
+433,2025-06-07,Customer_110,East,Electronics,Keyboard,3,5202,15606,1395.91
+434,2025-06-07,Customer_19,West,Groceries,Rice Bag,8,12943,103544,26018.84
+435,2025-06-08,Customer_112,Central,Groceries,Beverages,1,11764,11764,3123.68
+436,2025-06-08,Customer_8,Central,Clothing,Jeans,9,13346,120114,6081.51
+437,2025-06-08,Customer_82,West,Groceries,Rice Bag,2,4233,8466,2113.01
+438,2025-06-09,Customer_101,North,Electronics,Monitor,3,1974,5922,1040.4
+439,2025-06-09,Customer_76,South,Clothing,T-Shirt,3,2902,8706,2393.76
+440,2025-06-09,Customer_74,South,Furniture,Table,2,2042,4084,931.55
+441,2025-06-10,Customer_118,East,Furniture,Desk,9,7744,69696,6711.48
+442,2025-06-10,Customer_117,East,Office Supplies,Printer Paper,2,1828,3656,255.68
+443,2025-06-11,Customer_12,South,Furniture,Office Chair,3,2482,7446,1457.93
+444,2025-06-11,Customer_85,Central,Groceries,Cooking Oil,1,9542,9542,1459.45
+445,2025-06-11,Customer_54,Central,Electronics,Monitor,2,6763,13526,3407.06
+446,2025-06-12,Customer_30,North,Electronics,Keyboard,2,2023,4046,1200.56
+447,2025-06-12,Customer_63,South,Clothing,Shoes,7,559,3913,1240.01
+448,2025-06-12,Customer_118,South,Furniture,Bookshelf,4,13891,55564,14253.36
+449,2025-06-13,Customer_7,Central,Furniture,Sofa,4,6764,27056,8577.54
+450,2025-06-13,Customer_29,East,Electronics,Monitor,2,2211,4422,230.0
+451,2025-06-13,Customer_113,South,Office Supplies,Stapler,6,8967,53802,12467.74
+452,2025-06-14,Customer_102,West,Furniture,Sofa,1,1254,1254,321.63
+453,2025-06-14,Customer_30,Central,Groceries,Cooking Oil,8,3615,28920,5831.33
+454,2025-06-15,Customer_26,West,Office Supplies,File Organizer,6,4658,27948,4650.44
+455,2025-06-15,Customer_6,North,Furniture,Bookshelf,5,13029,65145,5798.84
+456,2025-06-15,Customer_42,Central,Furniture,Table,5,11550,57750,10582.01
+457,2025-06-16,Customer_113,South,Furniture,Sofa,4,2136,8544,1415.34
+458,2025-06-16,Customer_105,Central,Clothing,Cap,1,2132,2132,453.07
+459,2025-06-16,Customer_3,East,Groceries,Snacks Pack,2,1639,3278,861.14
+460,2025-06-17,Customer_46,Central,Furniture,Office Chair,5,8691,43455,13002.02
+461,2025-06-17,Customer_92,South,Clothing,Jacket,8,6826,54608,5196.3
+462,2025-06-17,Customer_51,West,Furniture,Bookshelf,1,3370,3370,1058.5
+463,2025-06-18,Customer_37,East,Electronics,Smartphone,7,2767,19369,1197.74
+464,2025-06-18,Customer_118,West,Electronics,Keyboard,3,10438,31314,10621.98
+465,2025-06-19,Customer_54,East,Groceries,Cooking Oil,6,12124,72744,19914.25
+466,2025-06-19,Customer_56,South,Clothing,Cap,4,2160,8640,2705.42
+467,2025-06-19,Customer_19,East,Clothing,T-Shirt,4,13351,53404,10551.53
+468,2025-06-20,Customer_33,East,Furniture,Sofa,8,2654,21232,3523.71
+469,2025-06-20,Customer_114,East,Office Supplies,Notebook,1,14202,14202,4521.0
+470,2025-06-20,Customer_51,West,Office Supplies,Pen Set,4,9294,37176,12521.4
+471,2025-06-21,Customer_81,Central,Electronics,Monitor,1,13368,13368,1865.24
+472,2025-06-21,Customer_69,East,Office Supplies,Stapler,7,2967,20769,5789.96
+473,2025-06-21,Customer_54,East,Groceries,Snacks Pack,5,2199,10995,3253.85
+474,2025-06-22,Customer_94,South,Electronics,Headphones,3,12506,37518,4134.31
+475,2025-06-22,Customer_65,East,Furniture,Office Chair,4,224,896,214.93
+476,2025-06-23,Customer_60,Central,Groceries,Spices,9,11590,104310,32891.79
+477,2025-06-23,Customer_34,South,Office Supplies,Pen Set,4,8805,35220,2019.85
+478,2025-06-23,Customer_14,East,Office Supplies,Stapler,2,2292,4584,1542.67
+479,2025-06-24,Customer_119,South,Office Supplies,Pen Set,2,8113,16226,1990.43
+480,2025-06-24,Customer_90,North,Clothing,Jeans,8,10550,84400,9565.37
+481,2025-06-24,Customer_118,East,Furniture,Bookshelf,7,1788,12516,3788.21
+482,2025-06-25,Customer_13,Central,Electronics,Laptop,5,7770,38850,6112.82
+483,2025-06-25,Customer_55,South,Electronics,Laptop,7,6887,48209,8909.26
+484,2025-06-25,Customer_20,West,Furniture,Sofa,2,6755,13510,1626.55
+485,2025-06-26,Customer_59,Central,Groceries,Beverages,7,7119,49833,6549.19
+486,2025-06-26,Customer_75,North,Furniture,Desk,9,14227,128043,21861.29
+487,2025-06-27,Customer_93,North,Electronics,Laptop,2,3367,6734,1535.66
+488,2025-06-27,Customer_6,South,Electronics,Smartphone,5,9280,46400,3471.4
+489,2025-06-27,Customer_65,South,Clothing,Jacket,3,4432,13296,4026.21
+490,2025-06-28,Customer_82,West,Clothing,Shoes,3,10580,31740,5608.95
+491,2025-06-28,Customer_17,Central,Clothing,Jacket,7,6561,45927,10075.87
+492,2025-06-28,Customer_120,South,Clothing,Jacket,7,13393,93751,8600.22
+493,2025-06-29,Customer_13,East,Groceries,Spices,5,9320,46600,6222.58
+494,2025-06-29,Customer_47,West,Office Supplies,Notebook,9,10021,90189,11786.84
+495,2025-06-29,Customer_12,East,Clothing,Jacket,5,11249,56245,4580.73
+496,2025-06-30,Customer_47,East,Clothing,T-Shirt,2,8135,16270,2613.16
+497,2025-06-30,Customer_71,West,Clothing,T-Shirt,9,13524,121716,21294.38
+498,2025-07-01,Customer_16,North,Groceries,Beverages,9,4624,41616,12939.62
+499,2025-07-01,Customer_87,Central,Electronics,Monitor,2,4176,8352,759.87
+500,2025-07-01,Customer_28,East,Clothing,Jeans,6,9331,55986,9435.84
+501,2025-07-02,Customer_107,Central,Electronics,Monitor,3,1748,5244,353.59
+502,2025-07-02,Customer_47,West,Furniture,Table,5,12049,60245,3277.81
+503,2025-07-02,Customer_100,South,Groceries,Cooking Oil,3,8288,24864,6734.67
+504,2025-07-03,Customer_24,West,Electronics,Monitor,9,9131,82179,5135.94
+505,2025-07-03,Customer_119,West,Furniture,Office Chair,1,10543,10543,943.13
+506,2025-07-04,Customer_42,Central,Clothing,Jacket,9,10089,90801,9490.68
+507,2025-07-04,Customer_55,South,Groceries,Rice Bag,7,3003,21021,5098.81
+508,2025-07-04,Customer_100,Central,Clothing,Jacket,7,7595,53165,16168.45
+509,2025-07-05,Customer_87,South,Electronics,Headphones,9,11967,107703,20183.41
+510,2025-07-05,Customer_29,East,Office Supplies,Printer Paper,9,2404,21636,2682.45
+511,2025-07-05,Customer_87,West,Clothing,Cap,4,14113,56452,19592.38
+512,2025-07-06,Customer_75,North,Groceries,Beverages,6,432,2592,288.99
+513,2025-07-06,Customer_57,North,Furniture,Sofa,9,13905,125145,18088.97
+514,2025-07-06,Customer_53,Central,Office Supplies,Stapler,8,11823,94584,30449.08
+515,2025-07-07,Customer_65,East,Clothing,Jacket,1,6907,6907,1044.35
+516,2025-07-07,Customer_46,South,Clothing,T-Shirt,2,11233,22466,2116.09
+517,2025-07-08,Customer_105,West,Groceries,Beverages,8,5885,47080,8224.53
+518,2025-07-08,Customer_21,Central,Office Supplies,Pen Set,5,7757,38785,5135.57
+519,2025-07-08,Customer_95,Central,Furniture,Desk,3,5285,15855,4902.18
+520,2025-07-09,Customer_108,East,Clothing,Cap,1,8088,8088,2785.17
+521,2025-07-09,Customer_95,East,Groceries,Cooking Oil,6,12144,72864,7947.84
+522,2025-07-09,Customer_90,East,Office Supplies,Printer Paper,9,5651,50859,6502.96
+523,2025-07-10,Customer_87,East,Electronics,Smartphone,7,9261,64827,15344.74
+524,2025-07-10,Customer_115,West,Furniture,Sofa,2,1496,2992,1011.42
+525,2025-07-10,Customer_119,North,Groceries,Cooking Oil,8,3412,27296,8359.85
+526,2025-07-11,Customer_39,East,Clothing,T-Shirt,1,12674,12674,4284.45
+527,2025-07-11,Customer_9,West,Furniture,Table,5,6417,32085,9154.69
+528,2025-07-12,Customer_43,North,Clothing,Shoes,5,14239,71195,20819.11
+529,2025-07-12,Customer_27,Central,Furniture,Bookshelf,9,4644,41796,8119.59
+530,2025-07-12,Customer_100,North,Groceries,Spices,9,9853,88677,15017.54
+531,2025-07-13,Customer_1,East,Office Supplies,Pen Set,9,11044,99396,19329.02
+532,2025-07-13,Customer_117,West,Office Supplies,Printer Paper,3,7978,23934,8024.56
+533,2025-07-13,Customer_18,South,Office Supplies,Pen Set,4,5156,20624,4521.24
+534,2025-07-14,Customer_65,West,Office Supplies,Pen Set,2,14280,28560,3069.57
+535,2025-07-14,Customer_87,West,Groceries,Beverages,9,4400,39600,4696.89
+536,2025-07-14,Customer_120,North,Electronics,Laptop,9,2980,26820,4811.89
+537,2025-07-15,Customer_99,Central,Office Supplies,Stapler,3,10842,32526,3029.61
+538,2025-07-15,Customer_78,Central,Furniture,Table,4,11230,44920,8665.1
+539,2025-07-16,Customer_93,Central,Furniture,Sofa,8,6896,55168,7652.27
+540,2025-07-16,Customer_68,East,Clothing,T-Shirt,3,2668,8004,1504.76
+541,2025-07-16,Customer_98,West,Office Supplies,File Organizer,8,10975,87800,21633.5
+542,2025-07-17,Customer_49,South,Office Supplies,Pen Set,7,3452,24164,3255.9
+543,2025-07-17,Customer_62,Central,Groceries,Spices,9,1024,9216,2093.22
+544,2025-07-17,Customer_10,South,Clothing,Cap,8,6734,53872,5983.75
+545,2025-07-18,Customer_3,West,Groceries,Spices,3,8733,26199,7042.38
+546,2025-07-18,Customer_36,East,Clothing,Shoes,9,10380,93420,25944.67
+547,2025-07-18,Customer_25,Central,Furniture,Desk,3,405,1215,106.44
+548,2025-07-19,Customer_54,Central,Office Supplies,Printer Paper,5,2191,10955,2720.17
+549,2025-07-19,Customer_32,North,Office Supplies,Pen Set,2,12741,25482,5736.81
+550,2025-07-20,Customer_17,South,Office Supplies,Pen Set,4,5879,23516,3267.97
+551,2025-07-20,Customer_101,Central,Electronics,Headphones,6,3000,18000,3674.81
+552,2025-07-20,Customer_81,West,Electronics,Headphones,9,13382,120438,35920.86
+553,2025-07-21,Customer_39,North,Office Supplies,Notebook,9,3864,34776,2060.73
+554,2025-07-21,Customer_13,South,Electronics,Keyboard,6,4557,27342,6823.03
+555,2025-07-21,Customer_63,South,Groceries,Snacks Pack,1,9491,9491,2385.25
+556,2025-07-22,Customer_67,South,Groceries,Rice Bag,4,1767,7068,1174.5
+557,2025-07-22,Customer_83,South,Clothing,Jeans,4,3690,14760,788.56
+558,2025-07-22,Customer_61,North,Furniture,Office Chair,7,14411,100877,21960.34
+559,2025-07-23,Customer_97,South,Groceries,Snacks Pack,1,5487,5487,359.4
+560,2025-07-23,Customer_80,East,Electronics,Keyboard,6,1199,7194,746.57
+561,2025-07-24,Customer_80,West,Office Supplies,Stapler,9,3931,35379,8956.04
+562,2025-07-24,Customer_57,East,Clothing,Jeans,5,13327,66635,8338.73
+563,2025-07-24,Customer_51,East,Office Supplies,Pen Set,2,4795,9590,2418.66
+564,2025-07-25,Customer_12,South,Clothing,T-Shirt,5,10770,53850,5785.01
+565,2025-07-25,Customer_5,South,Clothing,T-Shirt,9,6243,56187,9628.1
+566,2025-07-25,Customer_112,North,Office Supplies,Notebook,9,218,1962,496.9
+567,2025-07-26,Customer_33,West,Office Supplies,Pen Set,4,3965,15860,4282.93
+568,2025-07-26,Customer_29,West,Office Supplies,File Organizer,8,6681,53448,17765.14
+569,2025-07-26,Customer_62,North,Electronics,Laptop,1,10761,10761,3671.69
+570,2025-07-27,Customer_69,South,Groceries,Beverages,2,11937,23874,5363.41
+571,2025-07-27,Customer_76,South,Electronics,Headphones,7,7362,51534,11937.58
+572,2025-07-28,Customer_80,East,Furniture,Office Chair,2,5955,11910,2559.24
+573,2025-07-28,Customer_29,East,Furniture,Bookshelf,6,6363,38178,5313.89
+574,2025-07-28,Customer_84,East,Clothing,Shoes,3,10806,32418,7002.73
+575,2025-07-29,Customer_6,East,Groceries,Cooking Oil,9,12968,116712,29366.7
+576,2025-07-29,Customer_59,West,Electronics,Headphones,2,12900,25800,2637.39
+577,2025-07-29,Customer_10,South,Office Supplies,Pen Set,5,4957,24785,8221.61
+578,2025-07-30,Customer_98,West,Groceries,Snacks Pack,9,6324,56916,9814.91
+579,2025-07-30,Customer_7,West,Electronics,Keyboard,1,7504,7504,1388.81
+580,2025-07-30,Customer_73,West,Electronics,Smartphone,6,8567,51402,12824.71
+581,2025-07-31,Customer_54,East,Furniture,Desk,2,3690,7380,2339.59
+582,2025-07-31,Customer_111,West,Groceries,Rice Bag,4,3876,15504,3159.99
+583,2025-08-01,Customer_120,East,Office Supplies,Pen Set,1,4338,4338,1046.79
+584,2025-08-01,Customer_109,West,Furniture,Desk,8,10478,83824,9202.29
+585,2025-08-01,Customer_110,South,Clothing,T-Shirt,5,2546,12730,1581.93
+586,2025-08-02,Customer_67,North,Office Supplies,File Organizer,1,4626,4626,1056.77
+587,2025-08-02,Customer_36,East,Furniture,Desk,8,12149,97192,16448.23
+588,2025-08-02,Customer_110,East,Electronics,Headphones,1,7440,7440,832.28
+589,2025-08-03,Customer_60,South,Office Supplies,Notebook,1,10109,10109,3113.04
+590,2025-08-03,Customer_2,Central,Furniture,Bookshelf,6,2241,13446,2686.91
+591,2025-08-03,Customer_37,East,Furniture,Sofa,2,8233,16466,3293.6
+592,2025-08-04,Customer_77,South,Office Supplies,Pen Set,4,12743,50972,8781.96
+593,2025-08-04,Customer_79,West,Office Supplies,Printer Paper,1,9214,9214,2431.46
+594,2025-08-05,Customer_102,South,Furniture,Office Chair,6,13852,83112,8156.51
+595,2025-08-05,Customer_92,North,Groceries,Rice Bag,5,441,2205,693.49
+596,2025-08-05,Customer_35,East,Groceries,Beverages,4,12556,50224,2631.2
+597,2025-08-06,Customer_56,East,Clothing,Shoes,7,14176,99232,15585.95
+598,2025-08-06,Customer_109,South,Furniture,Sofa,7,14325,100275,32502.79
+599,2025-08-06,Customer_49,North,Groceries,Beverages,7,11287,79009,24721.59
+600,2025-08-07,Customer_6,South,Groceries,Spices,3,10548,31644,6358.54
+601,2025-08-07,Customer_87,North,Electronics,Keyboard,1,6419,6419,1974.67
+602,2025-08-07,Customer_29,South,Office Supplies,Notebook,5,12062,60310,6258.73
+603,2025-08-08,Customer_119,South,Clothing,Cap,8,796,6368,1691.48
+604,2025-08-08,Customer_30,South,Clothing,Jeans,1,4933,4933,491.94
+605,2025-08-09,Customer_10,North,Furniture,Bookshelf,3,11371,34113,2917.5
+606,2025-08-09,Customer_78,East,Furniture,Sofa,7,2494,17458,2149.41
+607,2025-08-09,Customer_9,East,Office Supplies,Printer Paper,1,3205,3205,998.17
+608,2025-08-10,Customer_65,North,Office Supplies,Pen Set,2,13865,27730,4813.58
+609,2025-08-10,Customer_48,Central,Electronics,Smartphone,1,12732,12732,1084.27
+610,2025-08-10,Customer_71,South,Groceries,Cooking Oil,5,12792,63960,16224.69
+611,2025-08-11,Customer_65,Central,Furniture,Office Chair,1,3845,3845,1106.7
+612,2025-08-11,Customer_3,Central,Electronics,Headphones,5,14514,72570,18620.7
+613,2025-08-11,Customer_73,West,Clothing,T-Shirt,8,10239,81912,24642.02
+614,2025-08-12,Customer_108,East,Electronics,Laptop,3,6973,20919,6013.53
+615,2025-08-12,Customer_66,East,Groceries,Snacks Pack,9,12916,116244,22702.84
+616,2025-08-13,Customer_104,South,Office Supplies,File Organizer,2,10874,21748,2919.99
+617,2025-08-13,Customer_104,South,Furniture,Sofa,4,3606,14424,1009.24
+618,2025-08-13,Customer_82,Central,Electronics,Laptop,2,6676,13352,3887.36
+619,2025-08-14,Customer_106,East,Clothing,Cap,3,14362,43086,3059.15
+620,2025-08-14,Customer_60,East,Office Supplies,Printer Paper,4,3090,12360,3053.15
+621,2025-08-14,Customer_2,East,Office Supplies,Stapler,1,14883,14883,3565.92
+622,2025-08-15,Customer_36,South,Furniture,Table,8,449,3592,770.16
+623,2025-08-15,Customer_81,West,Groceries,Cooking Oil,3,5530,16590,3917.6
+624,2025-08-15,Customer_9,West,Groceries,Snacks Pack,6,3172,19032,1857.59
+625,2025-08-16,Customer_36,North,Office Supplies,File Organizer,5,6076,30380,7282.61
+626,2025-08-16,Customer_61,North,Furniture,Sofa,6,2775,16650,1842.76
+627,2025-08-17,Customer_59,Central,Office Supplies,Notebook,2,1829,3658,1136.15
+628,2025-08-17,Customer_79,East,Furniture,Sofa,1,4001,4001,1035.65
+629,2025-08-17,Customer_23,North,Clothing,Jacket,2,7685,15370,4439.97
+630,2025-08-18,Customer_94,East,Electronics,Headphones,1,6311,6311,677.03
+631,2025-08-18,Customer_100,East,Furniture,Table,7,8157,57099,3936.52
+632,2025-08-18,Customer_101,West,Groceries,Beverages,4,403,1612,153.43
+633,2025-08-19,Customer_21,Central,Electronics,Keyboard,3,5910,17730,3850.98
+634,2025-08-19,Customer_120,East,Furniture,Office Chair,8,8292,66336,12001.9
+635,2025-08-20,Customer_8,North,Groceries,Cooking Oil,1,1405,1405,368.18
+636,2025-08-20,Customer_43,West,Office Supplies,Printer Paper,3,4660,13980,2652.67
+637,2025-08-20,Customer_35,South,Groceries,Spices,4,10898,43592,6893.12
+638,2025-08-21,Customer_48,West,Office Supplies,Stapler,5,3050,15250,834.52
+639,2025-08-21,Customer_32,West,Furniture,Office Chair,7,14742,103194,20999.02
+640,2025-08-21,Customer_80,East,Furniture,Bookshelf,5,11588,57940,13099.13
+641,2025-08-22,Customer_29,Central,Electronics,Monitor,3,11122,33366,8436.18
+642,2025-08-22,Customer_20,South,Groceries,Snacks Pack,3,11294,33882,11128.7
+643,2025-08-22,Customer_63,Central,Furniture,Sofa,5,12026,60130,10998.85
+644,2025-08-23,Customer_42,South,Furniture,Sofa,4,8045,32180,7335.35
+645,2025-08-23,Customer_18,Central,Office Supplies,Stapler,7,7037,49259,7976.84
+646,2025-08-24,Customer_5,West,Office Supplies,File Organizer,7,1648,11536,2806.44
+647,2025-08-24,Customer_22,North,Electronics,Laptop,3,13320,39960,9621.65
+648,2025-08-24,Customer_22,West,Clothing,T-Shirt,6,12217,73302,18349.56
+649,2025-08-25,Customer_50,West,Groceries,Cooking Oil,1,8766,8766,889.14
+650,2025-08-25,Customer_28,East,Clothing,Shoes,8,8481,67848,11572.57
+651,2025-08-25,Customer_49,Central,Groceries,Cooking Oil,6,14345,86070,28092.58
+652,2025-08-26,Customer_40,West,Furniture,Bookshelf,6,7375,44250,3095.65
+653,2025-08-26,Customer_116,West,Furniture,Office Chair,7,13655,95585,24584.84
+654,2025-08-26,Customer_111,East,Office Supplies,File Organizer,8,9335,74680,12145.38
+655,2025-08-27,Customer_84,East,Electronics,Headphones,5,1457,7285,1874.89
+656,2025-08-27,Customer_103,West,Electronics,Keyboard,5,5950,29750,5021.46
+657,2025-08-28,Customer_19,Central,Electronics,Smartphone,2,6265,12530,2191.06
+658,2025-08-28,Customer_20,East,Furniture,Desk,2,2975,5950,477.75
+659,2025-08-28,Customer_3,West,Clothing,Cap,5,10432,52160,17751.53
+660,2025-08-29,Customer_94,Central,Clothing,Jacket,8,9475,75800,22587.3
+661,2025-08-29,Customer_13,West,Clothing,T-Shirt,4,2348,9392,948.92
+662,2025-08-29,Customer_31,North,Clothing,Jeans,7,12498,87486,19161.4
+663,2025-08-30,Customer_44,East,Groceries,Cooking Oil,7,3416,23912,4364.51
+664,2025-08-30,Customer_53,North,Furniture,Office Chair,8,8617,68936,12927.53
+665,2025-08-30,Customer_115,North,Groceries,Rice Bag,8,8280,66240,20445.7
+666,2025-08-31,Customer_40,South,Groceries,Rice Bag,4,12194,48776,10088.24
+667,2025-08-31,Customer_44,West,Groceries,Rice Bag,6,1434,8604,2128.84
+668,2025-09-01,Customer_16,North,Electronics,Headphones,7,10222,71554,13323.14
+669,2025-09-01,Customer_81,Central,Electronics,Keyboard,1,1452,1452,294.82
+670,2025-09-01,Customer_90,West,Groceries,Rice Bag,6,11595,69570,23728.28
+671,2025-09-02,Customer_102,East,Electronics,Keyboard,6,6463,38778,4094.22
+672,2025-09-02,Customer_109,East,Office Supplies,Printer Paper,6,2985,17910,5748.34
+673,2025-09-02,Customer_10,East,Groceries,Rice Bag,3,14279,42837,3260.12
+674,2025-09-03,Customer_69,Central,Electronics,Headphones,4,3616,14464,832.71
+675,2025-09-03,Customer_103,West,Groceries,Cooking Oil,6,6731,40386,2027.22
+676,2025-09-03,Customer_20,South,Furniture,Desk,4,11156,44624,5337.78
+677,2025-09-04,Customer_15,South,Clothing,T-Shirt,1,3329,3329,403.23
+678,2025-09-04,Customer_90,East,Office Supplies,File Organizer,7,9912,69384,19549.28
+679,2025-09-05,Customer_17,North,Groceries,Cooking Oil,7,12500,87500,24573.03
+680,2025-09-05,Customer_43,Central,Groceries,Cooking Oil,5,1847,9235,1404.86
+681,2025-09-05,Customer_52,South,Office Supplies,Printer Paper,5,10823,54115,3272.52
+682,2025-09-06,Customer_9,West,Electronics,Laptop,6,13878,83268,8177.24
+683,2025-09-06,Customer_80,North,Office Supplies,Stapler,9,4071,36639,2377.3
+684,2025-09-06,Customer_57,South,Electronics,Keyboard,8,8463,67704,22119.59
+685,2025-09-07,Customer_104,East,Clothing,T-Shirt,3,12626,37878,8353.59
+686,2025-09-07,Customer_93,North,Electronics,Laptop,5,4124,20620,6196.72
+687,2025-09-07,Customer_64,Central,Furniture,Table,3,5117,15351,1170.74
+688,2025-09-08,Customer_11,East,Electronics,Headphones,8,9208,73664,11024.68
+689,2025-09-08,Customer_17,West,Furniture,Bookshelf,6,11610,69660,7501.89
+690,2025-09-09,Customer_115,Central,Clothing,Jeans,4,12189,48756,6496.22
+691,2025-09-09,Customer_13,North,Office Supplies,Printer Paper,4,7937,31748,8407.35
+692,2025-09-09,Customer_110,West,Electronics,Monitor,3,5505,16515,2203.74
+693,2025-09-10,Customer_42,South,Office Supplies,Printer Paper,2,3063,6126,1840.08
+694,2025-09-10,Customer_38,West,Clothing,Jeans,9,12854,115686,11434.09
+695,2025-09-10,Customer_34,South,Clothing,Cap,3,1473,4419,227.61
+696,2025-09-11,Customer_20,North,Furniture,Office Chair,8,11473,91784,9468.23
+697,2025-09-11,Customer_27,North,Groceries,Snacks Pack,1,470,470,88.7
+698,2025-09-11,Customer_26,West,Electronics,Keyboard,2,2598,5196,815.93
+699,2025-09-12,Customer_118,South,Clothing,Shoes,9,9993,89937,9478.44
+700,2025-09-12,Customer_84,South,Furniture,Table,1,827,827,71.09
+701,2025-09-13,Customer_38,West,Groceries,Rice Bag,4,1174,4696,846.0
+702,2025-09-13,Customer_5,North,Groceries,Rice Bag,6,2872,17232,1095.52
+703,2025-09-13,Customer_18,East,Clothing,Shoes,5,4259,21295,6642.03
+704,2025-09-14,Customer_89,North,Office Supplies,Pen Set,4,1208,4832,361.53
+705,2025-09-14,Customer_109,Central,Office Supplies,File Organizer,5,510,2550,404.08
+706,2025-09-14,Customer_69,Central,Office Supplies,File Organizer,9,14082,126738,28953.83
+707,2025-09-15,Customer_30,East,Electronics,Monitor,7,1825,12775,3664.48
+708,2025-09-15,Customer_94,West,Groceries,Spices,9,9006,81054,27632.69
+709,2025-09-15,Customer_89,West,Groceries,Cooking Oil,1,5758,5758,664.92
+710,2025-09-16,Customer_63,South,Groceries,Rice Bag,6,1649,9894,2939.17
+711,2025-09-16,Customer_80,Central,Electronics,Headphones,8,7045,56360,16441.02
+712,2025-09-17,Customer_17,Central,Electronics,Smartphone,6,13336,80016,12602.55
+713,2025-09-17,Customer_15,Central,Groceries,Snacks Pack,6,3780,22680,3750.89
+714,2025-09-17,Customer_60,East,Electronics,Keyboard,6,13469,80814,5897.04
+715,2025-09-18,Customer_47,North,Electronics,Smartphone,5,1185,5925,1021.02
+716,2025-09-18,Customer_4,North,Office Supplies,Pen Set,1,5568,5568,1472.32
+717,2025-09-18,Customer_63,East,Groceries,Beverages,3,7704,23112,5650.21
+718,2025-09-19,Customer_32,East,Clothing,Shoes,8,14431,115448,26962.8
+719,2025-09-19,Customer_65,North,Electronics,Headphones,3,5095,15285,4203.51
+720,2025-09-19,Customer_40,West,Furniture,Table,4,4724,18896,2192.44
+721,2025-09-20,Customer_118,East,Groceries,Cooking Oil,8,5087,40696,13861.15
+722,2025-09-20,Customer_8,North,Electronics,Keyboard,7,3775,26425,5004.47
+723,2025-09-21,Customer_80,South,Furniture,Table,3,3045,9135,2518.7
+724,2025-09-21,Customer_117,Central,Furniture,Desk,7,6915,48405,8866.4
+725,2025-09-21,Customer_110,North,Groceries,Spices,4,3364,13456,4366.72
+726,2025-09-22,Customer_96,North,Furniture,Desk,9,1964,17676,5664.71
+727,2025-09-22,Customer_11,North,Office Supplies,Stapler,1,7463,7463,2535.36
+728,2025-09-22,Customer_83,South,Clothing,T-Shirt,5,10855,54275,13640.82
+729,2025-09-23,Customer_22,West,Office Supplies,Notebook,7,9170,64190,11959.94
+730,2025-09-23,Customer_60,South,Furniture,Bookshelf,7,11733,82131,21059.51
+731,2025-09-23,Customer_73,South,Electronics,Headphones,7,13201,92407,21884.38
+732,2025-09-24,Customer_28,South,Groceries,Beverages,2,7615,15230,2672.0
+733,2025-09-24,Customer_110,North,Electronics,Smartphone,7,6982,48874,2686.98
+734,2025-09-25,Customer_10,North,Office Supplies,Printer Paper,3,5778,17334,989.99
+735,2025-09-25,Customer_64,South,Groceries,Spices,2,14656,29312,5155.64
+736,2025-09-25,Customer_115,South,Office Supplies,Stapler,2,12970,25940,1519.97
+737,2025-09-26,Customer_107,West,Furniture,Office Chair,4,6077,24308,5183.91
+738,2025-09-26,Customer_79,East,Office Supplies,Stapler,8,2102,16816,3429.71
+739,2025-09-26,Customer_43,Central,Clothing,Shoes,1,13574,13574,1592.17
+740,2025-09-27,Customer_90,Central,Clothing,Cap,4,3043,12172,793.22
+741,2025-09-27,Customer_71,North,Clothing,Cap,4,3395,13580,3771.52
+742,2025-09-27,Customer_47,West,Groceries,Snacks Pack,4,8154,32616,3746.77
+743,2025-09-28,Customer_55,East,Groceries,Spices,4,8676,34704,3289.07
+744,2025-09-28,Customer_69,North,Clothing,Jeans,6,4139,24834,5598.86
+745,2025-09-29,Customer_43,Central,Office Supplies,Pen Set,6,6564,39384,6043.29
+746,2025-09-29,Customer_73,West,Clothing,Shoes,7,14426,100982,24683.18
+747,2025-09-29,Customer_9,West,Clothing,T-Shirt,4,3321,13284,2246.29
+748,2025-09-30,Customer_22,Central,Clothing,Jacket,4,11428,45712,15858.72
+749,2025-09-30,Customer_106,South,Groceries,Cooking Oil,7,4875,34125,11711.15
+750,2025-09-30,Customer_61,Central,Office Supplies,Notebook,3,10022,30066,5721.69
+751,2025-10-01,Customer_10,West,Furniture,Bookshelf,2,6537,13074,1949.14
+752,2025-10-01,Customer_88,East,Electronics,Keyboard,1,5202,5202,1128.09
+753,2025-10-02,Customer_12,North,Clothing,Jeans,1,7592,7592,1500.71
+754,2025-10-02,Customer_106,Central,Electronics,Monitor,7,5705,39935,9214.64
+755,2025-10-02,Customer_26,East,Clothing,Shoes,8,9209,73672,18576.52
+756,2025-10-03,Customer_67,West,Groceries,Snacks Pack,1,2429,2429,560.97
+757,2025-10-03,Customer_38,West,Furniture,Sofa,9,13607,122463,14436.15
+758,2025-10-03,Customer_77,South,Clothing,Jeans,8,1584,12672,3113.14
+759,2025-10-04,Customer_84,South,Groceries,Spices,2,10802,21604,1815.43
+760,2025-10-04,Customer_66,South,Furniture,Desk,8,7440,59520,11285.06
+761,2025-10-04,Customer_98,South,Electronics,Smartphone,4,7406,29624,7092.36
+762,2025-10-05,Customer_36,West,Electronics,Headphones,8,14525,116200,16126.19
+763,2025-10-05,Customer_15,Central,Electronics,Smartphone,5,2372,11860,680.83
+764,2025-10-06,Customer_18,Central,Groceries,Cooking Oil,8,4181,33448,9701.99
+765,2025-10-06,Customer_45,West,Furniture,Sofa,4,7389,29556,6137.04
+766,2025-10-06,Customer_96,South,Groceries,Beverages,1,11380,11380,2889.27
+767,2025-10-07,Customer_16,Central,Furniture,Bookshelf,5,11100,55500,13326.3
+768,2025-10-07,Customer_87,Central,Clothing,T-Shirt,7,3829,26803,2422.26
+769,2025-10-07,Customer_54,South,Clothing,T-Shirt,2,8140,16280,1319.17
+770,2025-10-08,Customer_97,East,Clothing,Jacket,5,7654,38270,5618.72
+771,2025-10-08,Customer_84,Central,Clothing,Jacket,3,14156,42468,8677.84
+772,2025-10-08,Customer_69,Central,Electronics,Smartphone,9,14607,131463,10318.48
+773,2025-10-09,Customer_39,East,Clothing,Shoes,6,1567,9402,1611.67
+774,2025-10-09,Customer_46,West,Furniture,Bookshelf,3,2440,7320,1068.78
+775,2025-10-10,Customer_66,South,Groceries,Rice Bag,4,7693,30772,7006.49
+776,2025-10-10,Customer_60,East,Office Supplies,Notebook,3,11148,33444,7476.33
+777,2025-10-10,Customer_20,Central,Clothing,Shoes,9,14190,127710,39827.36
+778,2025-10-11,Customer_43,Central,Office Supplies,Stapler,9,13597,122373,17408.65
+779,2025-10-11,Customer_83,East,Groceries,Spices,8,2235,17880,3849.84
+780,2025-10-11,Customer_23,North,Furniture,Bookshelf,9,13531,121779,29905.3
+781,2025-10-12,Customer_26,East,Office Supplies,Printer Paper,6,2857,17142,3418.78
+782,2025-10-12,Customer_92,North,Clothing,T-Shirt,1,13743,13743,2933.19
+783,2025-10-12,Customer_68,Central,Clothing,Jacket,9,8033,72297,20325.16
+784,2025-10-13,Customer_117,East,Clothing,Jacket,5,12533,62665,16901.79
+785,2025-10-13,Customer_118,South,Electronics,Keyboard,6,10555,63330,16003.42
+786,2025-10-14,Customer_11,North,Office Supplies,Notebook,6,14512,87072,10906.96
+787,2025-10-14,Customer_111,East,Furniture,Sofa,9,4833,43497,12819.91
+788,2025-10-14,Customer_36,South,Groceries,Snacks Pack,3,9189,27567,5507.64
+789,2025-10-15,Customer_45,Central,Office Supplies,Printer Paper,8,1146,9168,458.91
+790,2025-10-15,Customer_38,West,Office Supplies,File Organizer,7,6560,45920,15252.38
+791,2025-10-15,Customer_41,South,Electronics,Smartphone,9,590,5310,1102.24
+792,2025-10-16,Customer_33,West,Furniture,Bookshelf,1,6067,6067,1016.36
+793,2025-10-16,Customer_4,South,Furniture,Sofa,6,9121,54726,6264.76
+794,2025-10-16,Customer_35,Central,Furniture,Office Chair,8,12228,97824,12353.06
+795,2025-10-17,Customer_43,West,Clothing,Jeans,9,5475,49275,6844.19
+796,2025-10-17,Customer_31,East,Office Supplies,Stapler,4,4716,18864,1399.42
+797,2025-10-18,Customer_30,West,Furniture,Office Chair,6,7570,45420,13054.75
+798,2025-10-18,Customer_90,North,Clothing,Shoes,5,12742,63710,21168.54
+799,2025-10-18,Customer_87,North,Electronics,Smartphone,6,4877,29262,6759.53
+800,2025-10-19,Customer_95,North,Office Supplies,File Organizer,5,14053,70265,17683.96
+801,2025-10-19,Customer_12,Central,Electronics,Smartphone,6,1061,6366,360.44
+802,2025-10-19,Customer_119,West,Electronics,Keyboard,1,9138,9138,819.26
+803,2025-10-20,Customer_44,Central,Furniture,Sofa,6,8665,51990,11949.3
+804,2025-10-20,Customer_38,West,Office Supplies,Pen Set,5,9601,48005,8774.03
+805,2025-10-20,Customer_68,East,Office Supplies,Pen Set,2,11659,23318,3636.0
+806,2025-10-21,Customer_6,West,Groceries,Cooking Oil,9,6846,61614,14144.66
+807,2025-10-21,Customer_51,West,Office Supplies,Printer Paper,7,12920,90440,20030.86
+808,2025-10-22,Customer_42,Central,Groceries,Spices,5,8871,44355,13358.45
+809,2025-10-22,Customer_111,Central,Office Supplies,Pen Set,3,13850,41550,11330.19
+810,2025-10-22,Customer_111,West,Groceries,Snacks Pack,6,788,4728,1587.31
+811,2025-10-23,Customer_47,West,Office Supplies,Pen Set,4,10106,40424,2773.59
+812,2025-10-23,Customer_112,East,Groceries,Spices,9,4099,36891,4701.06
+813,2025-10-23,Customer_41,North,Groceries,Rice Bag,6,11871,71226,14777.26
+814,2025-10-24,Customer_107,North,Clothing,T-Shirt,8,3199,25592,4746.54
+815,2025-10-24,Customer_81,South,Furniture,Sofa,9,8811,79299,12484.99
+816,2025-10-24,Customer_25,East,Office Supplies,File Organizer,2,3461,6922,1139.65
+817,2025-10-25,Customer_60,East,Clothing,Jeans,9,2426,21834,3260.78
+818,2025-10-25,Customer_97,West,Electronics,Monitor,4,1013,4052,1404.27
+819,2025-10-26,Customer_13,Central,Office Supplies,Pen Set,5,12635,63175,6551.85
+820,2025-10-26,Customer_119,North,Furniture,Desk,2,4470,8940,2920.97
+821,2025-10-26,Customer_55,South,Groceries,Cooking Oil,3,12522,37566,5540.11
+822,2025-10-27,Customer_88,West,Furniture,Table,9,13192,118728,20528.29
+823,2025-10-27,Customer_55,West,Office Supplies,Pen Set,1,3162,3162,653.16
+824,2025-10-27,Customer_37,South,Clothing,Cap,3,14121,42363,10407.85
+825,2025-10-28,Customer_112,West,Groceries,Beverages,3,4739,14217,4950.71
+826,2025-10-28,Customer_104,North,Clothing,Cap,5,6240,31200,5389.04
+827,2025-10-28,Customer_23,East,Office Supplies,Stapler,2,6174,12348,1520.54
+828,2025-10-29,Customer_45,East,Groceries,Rice Bag,2,3359,6718,1831.87
+829,2025-10-29,Customer_48,North,Office Supplies,Pen Set,4,10786,43144,5537.48
+830,2025-10-30,Customer_57,Central,Electronics,Keyboard,5,7457,37285,7604.37
+831,2025-10-30,Customer_87,South,Groceries,Spices,4,14636,58544,18944.13
+832,2025-10-30,Customer_41,West,Clothing,T-Shirt,2,14048,28096,4093.97
+833,2025-10-31,Customer_38,South,Electronics,Headphones,6,6260,37560,5468.99
+834,2025-10-31,Customer_99,Central,Furniture,Bookshelf,1,12127,12127,718.88
+835,2025-10-31,Customer_88,Central,Electronics,Monitor,3,11141,33423,8109.29
+836,2025-11-01,Customer_107,South,Electronics,Keyboard,2,12832,25664,3716.75
+837,2025-11-01,Customer_25,East,Groceries,Snacks Pack,6,5818,34908,4423.65
+838,2025-11-01,Customer_34,South,Furniture,Bookshelf,8,1662,13296,2199.42
+839,2025-11-02,Customer_6,Central,Electronics,Keyboard,5,5953,29765,2089.89
+840,2025-11-02,Customer_10,North,Electronics,Headphones,9,7099,63891,14291.99
+841,2025-11-03,Customer_95,South,Clothing,Cap,4,12678,50712,15672.24
+842,2025-11-03,Customer_4,North,Groceries,Rice Bag,1,471,471,70.57
+843,2025-11-03,Customer_119,Central,Electronics,Monitor,5,987,4935,1442.58
+844,2025-11-04,Customer_4,Central,Furniture,Table,9,13519,121671,29389.22
+845,2025-11-04,Customer_99,East,Electronics,Keyboard,5,11972,59860,3435.09
+846,2025-11-04,Customer_37,West,Clothing,Cap,8,8464,67712,18824.05
+847,2025-11-05,Customer_23,Central,Furniture,Sofa,3,2444,7332,2051.18
+848,2025-11-05,Customer_108,West,Electronics,Smartphone,7,12696,88872,9308.22
+849,2025-11-05,Customer_103,North,Electronics,Keyboard,7,1805,12635,2022.72
+850,2025-11-06,Customer_118,East,Office Supplies,Pen Set,4,9607,38428,9254.25
+851,2025-11-06,Customer_111,East,Office Supplies,Printer Paper,8,3632,29056,4680.04
+852,2025-11-07,Customer_55,East,Electronics,Monitor,1,5786,5786,1949.23
+853,2025-11-07,Customer_16,South,Office Supplies,Notebook,6,4527,27162,7977.95
+854,2025-11-07,Customer_83,West,Furniture,Sofa,1,12166,12166,3988.76
+855,2025-11-08,Customer_36,North,Office Supplies,Pen Set,9,13005,117045,30091.9
+856,2025-11-08,Customer_46,South,Groceries,Rice Bag,8,10770,86160,17505.22
+857,2025-11-08,Customer_3,West,Office Supplies,Pen Set,6,5508,33048,3013.65
+858,2025-11-09,Customer_72,East,Furniture,Table,3,10203,30609,4188.3
+859,2025-11-09,Customer_1,Central,Office Supplies,Notebook,8,1535,12280,2996.95
+860,2025-11-09,Customer_118,East,Office Supplies,Stapler,8,14030,112240,29770.48
+861,2025-11-10,Customer_75,South,Office Supplies,Printer Paper,5,9081,45405,7743.28
+862,2025-11-10,Customer_81,East,Groceries,Rice Bag,3,11895,35685,10655.99
+863,2025-11-11,Customer_116,East,Office Supplies,Printer Paper,1,3139,3139,840.03
+864,2025-11-11,Customer_79,North,Furniture,Desk,6,6614,39684,12252.39
+865,2025-11-11,Customer_98,South,Office Supplies,File Organizer,8,5807,46456,7801.66
+866,2025-11-12,Customer_1,Central,Clothing,T-Shirt,2,13957,27914,3536.47
+867,2025-11-12,Customer_82,North,Electronics,Keyboard,6,2190,13140,4125.62
+868,2025-11-12,Customer_54,East,Groceries,Rice Bag,2,13868,27736,6904.71
+869,2025-11-13,Customer_61,Central,Groceries,Beverages,5,1245,6225,676.74
+870,2025-11-13,Customer_43,South,Furniture,Desk,1,13335,13335,1693.47
+871,2025-11-13,Customer_39,Central,Furniture,Sofa,2,9253,18506,4234.45
+872,2025-11-14,Customer_20,Central,Electronics,Keyboard,3,14128,42384,9376.55
+873,2025-11-14,Customer_57,North,Electronics,Keyboard,2,8656,17312,3741.94
+874,2025-11-15,Customer_110,East,Furniture,Table,1,10766,10766,3538.16
+875,2025-11-15,Customer_4,West,Electronics,Laptop,2,7650,15300,2485.45
+876,2025-11-15,Customer_105,North,Electronics,Monitor,7,12715,89005,28957.98
+877,2025-11-16,Customer_88,North,Furniture,Desk,8,14548,116384,8653.07
+878,2025-11-16,Customer_43,Central,Groceries,Rice Bag,7,4484,31388,6361.35
+879,2025-11-16,Customer_98,North,Furniture,Bookshelf,4,10250,41000,11989.23
+880,2025-11-17,Customer_65,North,Furniture,Desk,4,6837,27348,4638.02
+881,2025-11-17,Customer_21,Central,Furniture,Bookshelf,9,6082,54738,8088.33
+882,2025-11-18,Customer_70,East,Furniture,Bookshelf,4,6303,25212,1779.83
+883,2025-11-18,Customer_24,South,Electronics,Laptop,7,8474,59318,10585.09
+884,2025-11-18,Customer_62,East,Electronics,Monitor,6,12946,77676,24979.8
+885,2025-11-19,Customer_42,South,Groceries,Snacks Pack,2,6280,12560,4220.42
+886,2025-11-19,Customer_38,South,Furniture,Desk,7,13472,94304,28601.88
+887,2025-11-19,Customer_44,South,Office Supplies,Stapler,2,8170,16340,4546.86
+888,2025-11-20,Customer_93,Central,Electronics,Monitor,6,10348,62088,6305.84
+889,2025-11-20,Customer_53,Central,Electronics,Headphones,6,14191,85146,9679.88
+890,2025-11-20,Customer_74,West,Clothing,T-Shirt,1,12352,12352,3593.13
+891,2025-11-21,Customer_79,West,Clothing,Cap,2,7157,14314,4806.0
+892,2025-11-21,Customer_50,North,Office Supplies,Pen Set,1,11091,11091,3204.55
+893,2025-11-22,Customer_54,South,Electronics,Monitor,5,3329,16645,1268.91
+894,2025-11-22,Customer_23,South,Furniture,Table,7,5729,40103,4530.41
+895,2025-11-22,Customer_97,North,Clothing,Jacket,4,11060,44240,13532.04
+896,2025-11-23,Customer_61,Central,Office Supplies,Notebook,2,1790,3580,1069.51
+897,2025-11-23,Customer_79,East,Groceries,Cooking Oil,3,14366,43098,10342.61
+898,2025-11-23,Customer_23,South,Electronics,Laptop,7,10954,76678,22833.35
+899,2025-11-24,Customer_1,South,Furniture,Bookshelf,4,10151,40604,13313.75
+900,2025-11-24,Customer_30,North,Furniture,Desk,4,13404,53616,8827.18
+901,2025-11-24,Customer_115,North,Electronics,Laptop,3,14471,43413,14321.38
+902,2025-11-25,Customer_81,West,Electronics,Headphones,2,1665,3330,346.48
+903,2025-11-25,Customer_15,Central,Clothing,Jeans,9,7582,68238,11853.62
+904,2025-11-26,Customer_74,East,Furniture,Office Chair,9,12588,113292,17913.53
+905,2025-11-26,Customer_88,Central,Groceries,Rice Bag,8,12853,102824,14332.96
+906,2025-11-26,Customer_2,South,Electronics,Keyboard,9,10435,93915,8168.19
+907,2025-11-27,Customer_17,South,Electronics,Monitor,5,7161,35805,12164.74
+908,2025-11-27,Customer_21,Central,Furniture,Bookshelf,2,13182,26364,3551.5
+909,2025-11-27,Customer_18,South,Furniture,Table,4,2348,9392,2158.39
+910,2025-11-28,Customer_29,South,Electronics,Laptop,4,7705,30820,6182.57
+911,2025-11-28,Customer_77,South,Office Supplies,Printer Paper,5,10686,53430,14595.56
+912,2025-11-28,Customer_26,South,Clothing,Jeans,1,6681,6681,1996.39
+913,2025-11-29,Customer_42,South,Office Supplies,Pen Set,3,4568,13704,1915.4
+914,2025-11-29,Customer_107,East,Clothing,T-Shirt,1,13054,13054,3914.65
+915,2025-11-30,Customer_118,Central,Clothing,Shoes,7,9461,66227,18046.08
+916,2025-11-30,Customer_25,South,Groceries,Rice Bag,6,2711,16266,2704.06
+917,2025-11-30,Customer_80,West,Groceries,Beverages,7,11696,81872,9475.69
+918,2025-12-01,Customer_26,South,Furniture,Desk,9,500,4500,738.65
+919,2025-12-01,Customer_26,West,Office Supplies,Printer Paper,2,597,1194,348.27
+920,2025-12-01,Customer_44,North,Electronics,Monitor,1,3861,3861,485.14
+921,2025-12-02,Customer_21,North,Furniture,Sofa,4,10351,41404,2557.92
+922,2025-12-02,Customer_48,South,Electronics,Keyboard,2,1499,2998,804.77
+923,2025-12-02,Customer_100,North,Office Supplies,Printer Paper,3,2921,8763,2900.71
+924,2025-12-03,Customer_12,North,Groceries,Beverages,4,12610,50440,11815.06
+925,2025-12-03,Customer_6,East,Groceries,Snacks Pack,4,7522,30088,9189.53
+926,2025-12-04,Customer_11,Central,Groceries,Snacks Pack,3,12865,38595,10496.31
+927,2025-12-04,Customer_15,South,Groceries,Spices,3,14628,43884,5965.68
+928,2025-12-04,Customer_11,Central,Furniture,Table,6,8207,49242,16179.89
+929,2025-12-05,Customer_12,North,Groceries,Snacks Pack,6,563,3378,262.86
+930,2025-12-05,Customer_17,North,Furniture,Office Chair,1,9354,9354,1317.35
+931,2025-12-05,Customer_103,West,Office Supplies,Notebook,4,11377,45508,4545.18
+932,2025-12-06,Customer_4,South,Furniture,Table,2,2444,4888,426.39
+933,2025-12-06,Customer_98,North,Clothing,T-Shirt,6,12879,77274,11476.4
+934,2025-12-06,Customer_73,West,Office Supplies,Notebook,2,2767,5534,740.95
+935,2025-12-07,Customer_10,West,Clothing,Cap,5,10651,53255,6776.36
+936,2025-12-07,Customer_76,North,Clothing,Cap,6,14265,85590,11385.72
+937,2025-12-08,Customer_94,North,Groceries,Beverages,7,11483,80381,26267.99
+938,2025-12-08,Customer_38,North,Electronics,Laptop,6,1469,8814,2721.3
+939,2025-12-08,Customer_6,North,Clothing,Jeans,1,13562,13562,3691.56
+940,2025-12-09,Customer_120,Central,Office Supplies,Pen Set,6,4124,24744,3325.72
+941,2025-12-09,Customer_56,North,Electronics,Headphones,9,955,8595,2589.17
+942,2025-12-09,Customer_110,North,Furniture,Bookshelf,9,7547,67923,11098.5
+943,2025-12-10,Customer_75,South,Furniture,Desk,7,937,6559,1119.57
+944,2025-12-10,Customer_2,Central,Groceries,Rice Bag,2,7272,14544,2443.08
+945,2025-12-10,Customer_114,East,Clothing,Jacket,6,4697,28182,4219.63
+946,2025-12-11,Customer_10,Central,Groceries,Beverages,7,8827,61789,21501.31
+947,2025-12-11,Customer_36,North,Furniture,Desk,1,1142,1142,154.6
+948,2025-12-12,Customer_19,North,Electronics,Monitor,2,13228,26456,3624.82
+949,2025-12-12,Customer_12,South,Furniture,Bookshelf,8,745,5960,398.53
+950,2025-12-12,Customer_26,Central,Furniture,Office Chair,6,9754,58524,8953.16
+951,2025-12-13,Customer_76,North,Furniture,Bookshelf,2,11410,22820,6230.56
+952,2025-12-13,Customer_86,Central,Furniture,Table,2,5292,10584,1780.52
+953,2025-12-13,Customer_73,West,Furniture,Sofa,5,9812,49060,12000.32
+954,2025-12-14,Customer_41,Central,Furniture,Sofa,5,14901,74505,10647.32
+955,2025-12-14,Customer_15,East,Furniture,Sofa,4,2076,8304,1344.42
+956,2025-12-14,Customer_26,West,Clothing,Jacket,5,3934,19670,2908.23
+957,2025-12-15,Customer_91,South,Groceries,Spices,7,10351,72457,8100.82
+958,2025-12-15,Customer_104,West,Office Supplies,File Organizer,5,13361,66805,4030.31
+959,2025-12-16,Customer_112,Central,Clothing,Jeans,1,10147,10147,2045.73
+960,2025-12-16,Customer_56,West,Groceries,Beverages,3,8588,25764,8839.36
+961,2025-12-16,Customer_109,North,Furniture,Table,6,3083,18498,4412.71
+962,2025-12-17,Customer_74,East,Electronics,Keyboard,9,854,7686,2087.24
+963,2025-12-17,Customer_54,East,Groceries,Spices,3,2769,8307,1174.17
+964,2025-12-17,Customer_25,West,Clothing,Jeans,7,3219,22533,2742.36
+965,2025-12-18,Customer_61,South,Groceries,Snacks Pack,5,4953,24765,6742.54
+966,2025-12-18,Customer_78,South,Electronics,Smartphone,4,7622,30488,5590.65
+967,2025-12-18,Customer_116,West,Clothing,Jeans,5,9257,46285,8900.26
+968,2025-12-19,Customer_91,East,Furniture,Office Chair,8,8298,66384,14814.57
+969,2025-12-19,Customer_49,West,Furniture,Office Chair,9,1035,9315,1875.96
+970,2025-12-20,Customer_43,East,Furniture,Office Chair,2,4222,8444,2727.24
+971,2025-12-20,Customer_111,South,Clothing,Jeans,4,13447,53788,7448.76
+972,2025-12-20,Customer_86,South,Clothing,Jacket,2,11456,22912,7997.27
+973,2025-12-21,Customer_55,West,Clothing,T-Shirt,5,2047,10235,2743.63
+974,2025-12-21,Customer_84,Central,Clothing,Jeans,7,7011,49077,7038.36
+975,2025-12-21,Customer_37,North,Groceries,Rice Bag,3,8805,26415,6194.83
+976,2025-12-22,Customer_52,West,Clothing,Shoes,3,564,1692,186.83
+977,2025-12-22,Customer_68,Central,Electronics,Monitor,2,14217,28434,4347.79
+978,2025-12-22,Customer_77,South,Furniture,Desk,7,652,4564,844.66
+979,2025-12-23,Customer_51,West,Furniture,Bookshelf,5,14927,74635,6522.67
+980,2025-12-23,Customer_49,Central,Electronics,Keyboard,9,1368,12312,3476.24
+981,2025-12-24,Customer_40,Central,Electronics,Monitor,6,7538,45228,2629.19
+982,2025-12-24,Customer_13,South,Clothing,Jeans,8,6952,55616,12264.97
+983,2025-12-24,Customer_108,West,Office Supplies,Notebook,6,10240,61440,19548.98
+984,2025-12-25,Customer_92,Central,Furniture,Bookshelf,8,11701,93608,18973.19
+985,2025-12-25,Customer_5,West,Clothing,T-Shirt,8,2012,16096,3604.68
+986,2025-12-25,Customer_97,East,Electronics,Keyboard,1,14772,14772,982.19
+987,2025-12-26,Customer_40,South,Groceries,Snacks Pack,3,9568,28704,5220.36
+988,2025-12-26,Customer_44,West,Groceries,Beverages,2,4252,8504,1629.94
+989,2025-12-26,Customer_113,Central,Office Supplies,File Organizer,7,2448,17136,888.59
+990,2025-12-27,Customer_120,East,Furniture,Bookshelf,7,11581,81067,7979.77
+991,2025-12-27,Customer_73,West,Furniture,Bookshelf,1,4578,4578,582.73
+992,2025-12-28,Customer_69,South,Clothing,Jacket,7,5785,40495,5517.58
+993,2025-12-28,Customer_40,West,Office Supplies,Notebook,4,6317,25268,2242.97
+994,2025-12-28,Customer_73,Central,Clothing,Shoes,4,8698,34792,2822.57
+995,2025-12-29,Customer_57,North,Groceries,Cooking Oil,3,9171,27513,2476.12
+996,2025-12-29,Customer_1,South,Office Supplies,Stapler,9,14806,133254,7957.49
+997,2025-12-29,Customer_86,East,Clothing,Cap,3,13876,41628,12196.74
+998,2025-12-30,Customer_109,South,Electronics,Keyboard,1,1745,1745,223.8
+999,2025-12-30,Customer_112,North,Office Supplies,Printer Paper,2,878,1756,547.44
+1000,2025-12-31,Customer_71,North,Furniture,Sofa,4,1625,6500,581.25
